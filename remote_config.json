@@ -1,17 +1,7 @@
-{
-  "ConfigVersion": 1,
-  "OkalaSearchUrl": "",
-  "TapsiSearchUrl": "",
-  "SnappSearchUrl": "",
-  "DigikalaJetSearchUrl": "",
-  "CustomDomExtractorJs": "",
-  "CustomNetworkInterceptorJs": "",
-  "NoticeMessage": "",
-  "BazaarRsaPublicKey": "",
-  "KillSwitchActive": false,
-  "KillSwitchMessage": "",
-  "BetaGateEnabled": false,
-  "BetaExpiryUtc": "",
-  "AllowedDeviceIds": [ "NK-139C-F986-B1B1" ],
-  "ProTesterDeviceIds": ["NK-139C-F986-B1B1"]
+﻿{
+  "v": 1,
+  "iv": "tVr4tp6\u002BP7pTpzbj",
+  "tag": "rtQZizd1xDz7vP4VkZy7\u002Bw==",
+  "payload": "tsNMAVgu/mVS8yMB0C3BhbAtieiM5FGCpnvyfsw/sG6WO\u002BWmm8uJTwZrVjxN0Xaq\u002Bt0akpxJr5vqAahZIkGmZTXDTV13gkRE1Olq19/dI18FtAbt/VbOCp0jKM2RryFLgbOUWKAQ/yzrm1kPPUJDM8dCZD7uneznLBMuNivmXkhFG2Zf38/ZIm1dL6KwkGfysCYEyepMbqPVU7cPnT6JbMP4bxFHhwLyyy4j11ZIbg9UUIfyJT0J0ZnrhSqPjnssRWm\u002BVromP4DOyO\u002Bx8Y98F2m8q\u002B3G/B2qBt6tGScNcSD\u002BkFXXIG2fZKx6jBwSeHPYCgHTfbNSeLy1WkUDKevOxLrVBX37hi9m19LiXqbqpTYLtKF\u002BeyhO/3Uc9Og5n0sacJspYumFEfhPWm4L8CZGbYWYz4E90Y9BmqVdwp6OuKhuC\u002BAhT89dvCqQnDpoFDnrDnD5\u002BCv\u002BtKerVtbccg8fwWT8mMMUbe9sW/u5/lx9zyftCg2H\u002BThhBW\u002BitBQA31Ib0qkNQyT/bIQ/69kWRytSy7MyyDQQiX\u002BkuNmHX4CwdeaQtZ6jPANN1GDMxo4Fl4fxoSYbxi9P3zWsUno1YA==",
+  "sig": "VLa\u002BHb74dhuSUYit6nQGvYrhmit\u002BhgzpIJ\u002Bf1BCWOpLt6PGZ5qzh61lcz\u002B5u8lVibEbXmKxWSqOeyP1p2wmCTb\u002Bs2hPFUt0x8J8SzhboRw9INbaHS9KkxtSN/AfapxbeOmirJkG\u002BIGSY255o9XxC554d4SWYBp\u002Byx7p7bW6fFNYDtwE6fie7Q8zS5Jqpi4zsxHFjsrLAXAFRfVYUM/sOQwKHHZ6ly7yWXzj6ZACPE69nIH/kv\u002BTl6BkSqEkVkx5Jky98uce8IeVQn\u002BtrxanIb9D6skdOpbY1Hq9hnoB4JR11h/KGOBRueELlafgunq8KWU/tzDlWfQoP2QnGay2JPQ=="
 }
