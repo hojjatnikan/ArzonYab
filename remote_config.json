@@ -1,0 +1,17 @@
+{
+  "ConfigVersion": 1,
+  "OkalaSearchUrl": "",
+  "TapsiSearchUrl": "",
+  "SnappSearchUrl": "",
+  "DigikalaJetSearchUrl": "",
+  "CustomDomExtractorJs": "",
+  "CustomNetworkInterceptorJs": "",
+  "NoticeMessage": "",
+  "BazaarRsaPublicKey": "",
+  "KillSwitchActive": false,
+  "KillSwitchMessage": "",
+  "BetaGateEnabled": false,
+  "BetaExpiryUtc": "",
+  "AllowedDeviceIds": [ "NK-139C-F986-B1B1" ],
+  "ProTesterDeviceIds": ["NK-139C-F986-B1B1"]
+}
